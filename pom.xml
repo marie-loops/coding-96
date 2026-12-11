@@ -110,7 +110,7 @@
     <dependency>
       <groupId>mysql</groupId>
       <artifactId>mysql-connector-java</artifactId>
-      <version>5.1.6</version>
+      <version>8.0.33</version>
     </dependency>
 
     <dependency>
@@ -258,6 +258,14 @@
           <verbose>true</verbose>
           <overwrite>true</overwrite>
         </configuration>
+        <!-- Add this block so the generator uses the modern driver -->
+        <dependencies>
+          <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+            <version>8.0.33</version>
+          </dependency>
+        </dependencies>
       </plugin>
 
       <!-- geelynote maven的核心插件之-complier插件默认只支持编译Java 1.4，因此需要加上支持高版本jre的配置，在pom.xml里面加上 增加编译插件 -->
